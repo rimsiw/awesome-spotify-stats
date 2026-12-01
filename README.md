@@ -11,6 +11,7 @@ This small list will provide you with many amazing and unique apps, sites and ot
 - [Spotify Pie](https://huangdarren1106.github.io/#) - turn your favourite artists from last month into sharable pie chart (not literally-)
 - [Discover Quickly](https://discoverquickly.com/) - sort your playlists by various criteria, like danceability or popularity
 - [receiptify](https://receiptify.herokuapp.com/) - generate your favourite songs or artists on aesthetic receipt
+- [mystats.music](https://mystats.music) - your full Spotify history, not just recent months: every year and all time, song-level genres, the record labels behind your music, where your artists are from and your decades; no login, also works with Apple Music, with a [live demo](https://mystats.music/stats-preview)
 
 ## Specific
 - [Obscurify](https://obscurifymusic.com/login) - check your favourite artist and song obscurity level
